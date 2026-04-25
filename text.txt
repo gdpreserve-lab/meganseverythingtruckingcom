@@ -1,0 +1,1 @@
+ubuntu@sandbox:~/megans-everything-trucking $ cat > /home/ubuntu/megans-everything-trucking/DEPLOYMENT.md << 'EOF'
